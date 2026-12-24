@@ -16,4 +16,12 @@
 
 
 ## Compétences
-Python, Java, Rust, Spring Boot, Hibernate, PostgreSQL
+
+| Domaine | Compétences |
+|---|---|
+| Langages | Python, Java, C, Rust |
+| Backend et données | Spring Boot, Hibernate, PostgreSQL |
+| Bibliothèques | NumPy, Pandas, Matplotlib, NetworkX, Tkinter |
+| Algorithmique | Théorie des graphes, PageRank, minimax |
+| Simulation | Événements discrets, intervalles de confiance |
+| Outils | Git, GitHub |
