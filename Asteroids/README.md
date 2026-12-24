@@ -27,16 +27,6 @@ dans le cadre d'un projet universitaire (UVSQ).
 | <kbd>Échap</kbd> | Quitter |
 
 
-## Commandes
-
-| Touche | Action |
-|---|---|
-| B, I, H puis Entrée | Choisir le niveau et lancer la partie |
-| ↑ / ↓ | Accélérer / freiner |
-| ← / → | Tourner |
-| Espace | Tirer |
-| Échap | Quitter |
-
 ## Lancer le jeu
     cd Asteroids
     cargo run --release
