@@ -8,7 +8,7 @@
 |---|---|---|
 | [Asteroids](./Asteroids) | Jeu d'arcade réalisé en binôme | Rust, Macroquad |
 | [Grammaires](./Grammaire) | Mise sous formes normales de Chomsky et Greibach, génération de mots | Python |
-| [Réseau backbone](./Graphes) | Simulation d'un réseau hiérarchique à 3 niveaux | Python, Tkinter, NumPy |
+| [Plus courts chemins](./Graphes) | Simulation d'un réseau hiérarchique à 3 niveaux | Python, Tkinter, NumPy |
 
 ## Compétences
 Python, Java, Rust, Spring Boot, Hibernate, PostgreSQL
