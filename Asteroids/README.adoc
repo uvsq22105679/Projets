@@ -10,6 +10,24 @@ dans le cadre d'un projet universitaire (UVSQ).
 - Passage d'un bord de l'écran à l'autre pour le vaisseau et les astéroïdes
 - Sprites, effets sonores, écrans de victoire et de défaite
 
+
+## Commandes
+
+**Menu**
+
+<kbd>B</kbd> facile · <kbd>I</kbd> intermédiaire · <kbd>H</kbd> difficile, puis <kbd>Entrée</kbd> pour lancer
+
+**En jeu**
+
+| Touche | Action |
+|:---:|---|
+| <kbd>↑</kbd> | Accélérer |
+| <kbd>↓</kbd> | Freiner |
+| <kbd>←</kbd> <kbd>→</kbd> | Tourner |
+| <kbd>Espace</kbd> | Tirer |
+| <kbd>Échap</kbd> | Quitter |
+
+
 ## Commandes
 
 | Touche | Action |
