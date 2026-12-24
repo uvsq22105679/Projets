@@ -1,7 +1,6 @@
 # Hajar CHERQI
 
-Étudiante en M2 AMIS (Université Paris-Saclay).
-Je recherche un stage de fin d'études en IA, data et développement à partir d'avril 2027.
+Étudiante en M2 AMIS (Université Paris-Saclay).Étudiante en M2 AMIS à l'Université Paris-Saclay, je suis passionnée par l'informatique, en particulier la data et l'intelligence artificielle. J'aime comprendre un problème, le modéliser.
 
 ## Projets
 
