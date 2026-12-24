@@ -11,6 +11,7 @@ dans le cadre d'un projet universitaire (UVSQ).
 - Sprites, effets sonores, écrans de victoire et de défaite
 
 ## Commandes
+
 | Touche | Action |
 |---|---|
 | B, I, H puis Entrée | Choisir le niveau et lancer la partie |
