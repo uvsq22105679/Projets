@@ -10,7 +10,6 @@ dans le cadre d'un projet universitaire (UVSQ).
 - Passage d'un bord de l'écran à l'autre pour le vaisseau et les astéroïdes
 - Sprites, effets sonores, écrans de victoire et de défaite
 
-
 ## Commandes
 
 **Menu**
